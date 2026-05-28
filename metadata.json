@@ -1,0 +1,6 @@
+{
+  "name": "Andd Baay",
+  "description": "Plateforme collaborative de gestion agricole native, conçue pour les exploitations sahéliennes (offline-first, Wolof/Français).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
